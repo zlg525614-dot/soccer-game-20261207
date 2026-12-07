@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meadow Cup: Foxes vs Herons</title>
+  <link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAf0lEQVR42q1TwRGAIAyDLoA/nKHuP4rOoD+dAF+5qznpcUB+LU0baAhhELF2kLIWGz/XEZsaMJHBjWKNfJ/7h7ism68mZS0pa2FwDnXgiScXU+10hljpVjaTEKMGHPEmt+Rl1Ae/DXgDXl7sWrzH4muAI1Ot3GOkuVbu+UzDeAFIPlXQwtWt2AAAAABJRU5ErkJggg==" />
+  <style>
+    :root {
+      --bg-outer: #161d26;
+      --frame-shadow: rgba(0, 0, 0, 0.45);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html,
+    body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: var(--bg-outer);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+
+    #stage {
+      width: 100vw;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    #game-canvas {
+      display: block;
+      max-width: 100vw;
+      max-height: 100vh;
+      aspect-ratio: 16 / 10;
+      background: #1f2a35;
+      box-shadow: 0 20px 60px var(--frame-shadow);
+      cursor: crosshair;
+      touch-action: none;
+    }
+  </style>
+</head>
+<body>
+  <main id="stage">
+    <canvas id="game-canvas" width="1280" height="800" aria-label="Meadow Cup: Foxes vs Herons 5v5 soccer game"></canvas>
+  </main>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
